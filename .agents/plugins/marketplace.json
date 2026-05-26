@@ -1,0 +1,204 @@
+{
+  "name": "fingerskier-codex-plugins",
+  "interface": {
+    "displayName": "Fingerskier Codex Plugins"
+  },
+  "plugins": [
+    {
+      "name": "build123d",
+      "source": {
+        "source": "local",
+        "path": "./plugins/build123d"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity",
+      "homepage": "https://github.com/fingerskier/build123d-claude-plugin",
+      "description": "CAD modeling with build123d \u2014 create, inspect, and export parametric 3D models using Python"
+    },
+    {
+      "name": "remote-access",
+      "source": {
+        "source": "local",
+        "path": "./plugins/remote-access"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity",
+      "homepage": "https://github.com/fingerskier/claude-remote-access",
+      "description": "Develop on remote/embedded devices over SSH \u2014 read, write, edit, glob, grep, and bash on an armv7l Pi or any SSH host"
+    },
+    {
+      "name": "dex",
+      "source": {
+        "source": "local",
+        "path": "./plugins/dex"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity",
+      "homepage": "https://github.com/fingerskier/dex-claude-plugin",
+      "description": "Scheduler plugin for Codex"
+    },
+    {
+      "name": "dude",
+      "source": {
+        "source": "local",
+        "path": "./plugins/dude"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity",
+      "homepage": "https://github.com/fingerskier/dude-claude-plugin",
+      "description": "RAG and cross-project memory with auto-retrieve/persist hooks"
+    },
+    {
+      "name": "fleet",
+      "source": {
+        "source": "local",
+        "path": "./plugins/fleet"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity",
+      "homepage": "https://github.com/fingerskier/fleet-claude-plugin",
+      "description": "AWS services monitor \u2014 EC2, S3, Lambda, ECS, CloudWatch, CloudFormation"
+    },
+    {
+      "name": "micropython",
+      "source": {
+        "source": "local",
+        "path": "./plugins/micropython"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity",
+      "homepage": "https://github.com/fingerskier/micropython-claude-plugin",
+      "description": "Interact with MicroPython devices within Codex"
+    },
+    {
+      "name": "mozart",
+      "source": {
+        "source": "local",
+        "path": "./plugins/mozart"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity",
+      "homepage": "https://github.com/fingerskier/mozart-claude-plugin",
+      "description": "MIDI plugin \u2014 load, analyze, edit, and compose MIDI files"
+    },
+    {
+      "name": "openscad",
+      "source": {
+        "source": "local",
+        "path": "./plugins/openscad"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity",
+      "homepage": "https://github.com/fingerskier/openscad-claude-plugin",
+      "description": "OpenSCAD parametric modeling \u2014 generate, edit, and inspect 3D models"
+    },
+    {
+      "name": "skidl",
+      "source": {
+        "source": "local",
+        "path": "./plugins/skidl"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity",
+      "homepage": "https://github.com/fingerskier/skidl-claude-plugin",
+      "description": "Design electronic schematics and PCB layouts using SKiDL"
+    },
+    {
+      "name": "spotify",
+      "source": {
+        "source": "local",
+        "path": "./plugins/spotify"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity",
+      "homepage": "https://github.com/fingerskier/spotify-claude-plugin",
+      "description": "Control Spotify playback \u2014 play, pause, skip, search, queue, volume, and more"
+    },
+    {
+      "name": "tail",
+      "source": {
+        "source": "local",
+        "path": "./plugins/tail"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity",
+      "homepage": "https://github.com/fingerskier/tail-claude-plugin",
+      "description": "Run background processes and stream logs back to Codex"
+    },
+    {
+      "name": "song2html",
+      "source": {
+        "source": "local",
+        "path": "./plugins/song2html"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity",
+      "homepage": "https://github.com/fingerskier/song2html",
+      "description": "Read, write, parse, transpose, and render song chord charts"
+    },
+    {
+      "name": "terse",
+      "source": {
+        "source": "local",
+        "path": "./plugins/terse"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity",
+      "homepage": "https://github.com/fingerskier/terse-claude-plugin",
+      "description": "Ultra-compressed communication \u2014 cuts 50-70% of output tokens"
+    },
+    {
+      "name": "theology",
+      "source": {
+        "source": "local",
+        "path": "./plugins/theology"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity",
+      "homepage": "https://github.com/fingerskier/theology-claude-plugin",
+      "description": "Exegetical theology research \u2014 rigorous, multi-perspective Biblical exegesis"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "fleet",
+  "version": "0.1.0",
+  "description": "AWS services monitor \u2014 EC2, S3, Lambda, ECS, CloudWatch, CloudFormation",
+  "homepage": "https://github.com/fingerskier/fleet-claude-plugin",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fingerskier/fleet-claude-plugin"
+  },
+  "interface": {
+    "displayName": "fleet",
+    "description": "AWS services monitor \u2014 EC2, S3, Lambda, ECS, CloudWatch, CloudFormation"
+  },
+  "codex": {
+    "upstream": "claude",
+    "notes": "Codex wrapper manifest generated from fingerskier/claude-plugins marketplace reference."
+  }
+}
