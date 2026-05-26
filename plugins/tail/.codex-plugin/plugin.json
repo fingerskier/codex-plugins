@@ -1,0 +1,18 @@
+{
+  "name": "tail",
+  "version": "0.1.0",
+  "description": "Run background processes and stream logs back to Codex",
+  "homepage": "https://github.com/fingerskier/tail-claude-plugin",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fingerskier/tail-claude-plugin"
+  },
+  "interface": {
+    "displayName": "tail",
+    "description": "Run background processes and stream logs back to Codex"
+  },
+  "codex": {
+    "upstream": "claude",
+    "notes": "Codex wrapper manifest generated from fingerskier/claude-plugins marketplace reference."
+  }
+}
