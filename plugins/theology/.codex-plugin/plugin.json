@@ -1,18 +1,29 @@
 {
   "name": "theology",
   "version": "0.1.0",
-  "description": "Exegetical theology research \u2014 rigorous, multi-perspective Biblical exegesis",
+  "description": "Exegetical theology research - rigorous, multi-perspective Biblical exegesis",
+  "author": {
+    "name": "Fingerskier",
+    "url": "https://github.com/fingerskier"
+  },
   "homepage": "https://github.com/fingerskier/theology-claude-plugin",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/fingerskier/theology-claude-plugin"
-  },
+  "repository": "https://github.com/fingerskier/theology-claude-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "codex",
+    "plugin",
+    "theology"
+  ],
   "interface": {
-    "displayName": "theology",
-    "description": "Exegetical theology research \u2014 rigorous, multi-perspective Biblical exegesis"
-  },
-  "codex": {
-    "upstream": "claude",
-    "notes": "Codex wrapper manifest generated from fingerskier/claude-plugins marketplace reference."
+    "displayName": "Theology",
+    "shortDescription": "Exegetical theology research - rigorous, multi-perspective Biblical exegesis",
+    "longDescription": "Exegetical theology research - rigorous, multi-perspective Biblical exegesis. This Codex marketplace wrapper points at the upstream Fingerskier plugin repository.",
+    "developerName": "Fingerskier",
+    "category": "Productivity",
+    "capabilities": [],
+    "websiteURL": "https://github.com/fingerskier/theology-claude-plugin",
+    "defaultPrompt": [
+      "Help me study this Biblical passage."
+    ]
   }
 }

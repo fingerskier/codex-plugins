@@ -1,18 +1,29 @@
 {
   "name": "build123d",
   "version": "0.1.0",
-  "description": "CAD modeling with build123d \u2014 create, inspect, and export parametric 3D models using Python",
-  "homepage": "https://github.com/fingerskier/build123d-claude-plugin",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/fingerskier/build123d-claude-plugin"
+  "description": "CAD modeling with build123d - create, inspect, and export parametric 3D models using Python",
+  "author": {
+    "name": "Fingerskier",
+    "url": "https://github.com/fingerskier"
   },
+  "homepage": "https://github.com/fingerskier/build123d-claude-plugin",
+  "repository": "https://github.com/fingerskier/build123d-claude-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "codex",
+    "plugin",
+    "build123d"
+  ],
   "interface": {
     "displayName": "build123d",
-    "description": "CAD modeling with build123d \u2014 create, inspect, and export parametric 3D models using Python"
-  },
-  "codex": {
-    "upstream": "claude",
-    "notes": "Codex wrapper manifest generated from fingerskier/claude-plugins marketplace reference."
+    "shortDescription": "CAD modeling with build123d - create, inspect, and export parametric 3D models using Python",
+    "longDescription": "CAD modeling with build123d - create, inspect, and export parametric 3D models using Python. This Codex marketplace wrapper points at the upstream Fingerskier plugin repository.",
+    "developerName": "Fingerskier",
+    "category": "Productivity",
+    "capabilities": [],
+    "websiteURL": "https://github.com/fingerskier/build123d-claude-plugin",
+    "defaultPrompt": [
+      "Help me model a parametric part with build123d."
+    ]
   }
 }

@@ -1,18 +1,29 @@
 {
   "name": "dude",
   "version": "0.1.0",
-  "description": "RAG and cross-project memory with auto-retrieve/persist hooks",
+  "description": "RAG and cross-project memory with auto-retrieve and persist hooks",
+  "author": {
+    "name": "Fingerskier",
+    "url": "https://github.com/fingerskier"
+  },
   "homepage": "https://github.com/fingerskier/dude-claude-plugin",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/fingerskier/dude-claude-plugin"
-  },
+  "repository": "https://github.com/fingerskier/dude-claude-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "codex",
+    "plugin",
+    "dude"
+  ],
   "interface": {
-    "displayName": "dude",
-    "description": "RAG and cross-project memory with auto-retrieve/persist hooks"
-  },
-  "codex": {
-    "upstream": "claude",
-    "notes": "Codex wrapper manifest generated from fingerskier/claude-plugins marketplace reference."
+    "displayName": "Dude",
+    "shortDescription": "RAG and cross-project memory with auto-retrieve and persist hooks",
+    "longDescription": "RAG and cross-project memory with auto-retrieve and persist hooks. This Codex marketplace wrapper points at the upstream Fingerskier plugin repository.",
+    "developerName": "Fingerskier",
+    "category": "Productivity",
+    "capabilities": [],
+    "websiteURL": "https://github.com/fingerskier/dude-claude-plugin",
+    "defaultPrompt": [
+      "Help me recall relevant project memory."
+    ]
   }
 }

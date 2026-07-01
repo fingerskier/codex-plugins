@@ -1,18 +1,29 @@
 {
   "name": "remote-access",
   "version": "0.1.0",
-  "description": "Develop on remote/embedded devices over SSH \u2014 read, write, edit, glob, grep, and bash on an armv7l Pi or any SSH host",
+  "description": "Develop on remote or embedded devices over SSH - read, write, edit, glob, grep, and run shell commands",
+  "author": {
+    "name": "Fingerskier",
+    "url": "https://github.com/fingerskier"
+  },
   "homepage": "https://github.com/fingerskier/claude-remote-access",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/fingerskier/claude-remote-access"
-  },
+  "repository": "https://github.com/fingerskier/claude-remote-access",
+  "license": "Apache-2.0",
+  "keywords": [
+    "codex",
+    "plugin",
+    "remote-access"
+  ],
   "interface": {
-    "displayName": "remote-access",
-    "description": "Develop on remote/embedded devices over SSH \u2014 read, write, edit, glob, grep, and bash on an armv7l Pi or any SSH host"
-  },
-  "codex": {
-    "upstream": "claude",
-    "notes": "Codex wrapper manifest generated from fingerskier/claude-plugins marketplace reference."
+    "displayName": "Remote Access",
+    "shortDescription": "Develop on remote or embedded devices over SSH - read, write, edit, glob, grep, and run shell commands",
+    "longDescription": "Develop on remote or embedded devices over SSH - read, write, edit, glob, grep, and run shell commands. This Codex marketplace wrapper points at the upstream Fingerskier plugin repository.",
+    "developerName": "Fingerskier",
+    "category": "Productivity",
+    "capabilities": [],
+    "websiteURL": "https://github.com/fingerskier/claude-remote-access",
+    "defaultPrompt": [
+      "Help me inspect a remote device over SSH."
+    ]
   }
 }

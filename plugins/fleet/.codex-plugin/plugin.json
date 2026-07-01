@@ -1,18 +1,29 @@
 {
   "name": "fleet",
   "version": "0.1.0",
-  "description": "AWS services monitor \u2014 EC2, S3, Lambda, ECS, CloudWatch, CloudFormation",
+  "description": "AWS services monitor for EC2, S3, Lambda, ECS, CloudWatch, and CloudFormation",
+  "author": {
+    "name": "Fingerskier",
+    "url": "https://github.com/fingerskier"
+  },
   "homepage": "https://github.com/fingerskier/fleet-claude-plugin",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/fingerskier/fleet-claude-plugin"
-  },
+  "repository": "https://github.com/fingerskier/fleet-claude-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "codex",
+    "plugin",
+    "fleet"
+  ],
   "interface": {
-    "displayName": "fleet",
-    "description": "AWS services monitor \u2014 EC2, S3, Lambda, ECS, CloudWatch, CloudFormation"
-  },
-  "codex": {
-    "upstream": "claude",
-    "notes": "Codex wrapper manifest generated from fingerskier/claude-plugins marketplace reference."
+    "displayName": "Fleet",
+    "shortDescription": "AWS services monitor for EC2, S3, Lambda, ECS, CloudWatch, and CloudFormation",
+    "longDescription": "AWS services monitor for EC2, S3, Lambda, ECS, CloudWatch, and CloudFormation. This Codex marketplace wrapper points at the upstream Fingerskier plugin repository.",
+    "developerName": "Fingerskier",
+    "category": "Productivity",
+    "capabilities": [],
+    "websiteURL": "https://github.com/fingerskier/fleet-claude-plugin",
+    "defaultPrompt": [
+      "Help me inspect my AWS resources."
+    ]
   }
 }

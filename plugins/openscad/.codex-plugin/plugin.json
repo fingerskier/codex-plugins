@@ -1,18 +1,29 @@
 {
   "name": "openscad",
   "version": "0.1.0",
-  "description": "OpenSCAD parametric modeling \u2014 generate, edit, and inspect 3D models",
+  "description": "OpenSCAD parametric modeling - generate, edit, and inspect 3D models",
+  "author": {
+    "name": "Fingerskier",
+    "url": "https://github.com/fingerskier"
+  },
   "homepage": "https://github.com/fingerskier/openscad-claude-plugin",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/fingerskier/openscad-claude-plugin"
-  },
+  "repository": "https://github.com/fingerskier/openscad-claude-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "codex",
+    "plugin",
+    "openscad"
+  ],
   "interface": {
-    "displayName": "openscad",
-    "description": "OpenSCAD parametric modeling \u2014 generate, edit, and inspect 3D models"
-  },
-  "codex": {
-    "upstream": "claude",
-    "notes": "Codex wrapper manifest generated from fingerskier/claude-plugins marketplace reference."
+    "displayName": "OpenSCAD",
+    "shortDescription": "OpenSCAD parametric modeling - generate, edit, and inspect 3D models",
+    "longDescription": "OpenSCAD parametric modeling - generate, edit, and inspect 3D models. This Codex marketplace wrapper points at the upstream Fingerskier plugin repository.",
+    "developerName": "Fingerskier",
+    "category": "Productivity",
+    "capabilities": [],
+    "websiteURL": "https://github.com/fingerskier/openscad-claude-plugin",
+    "defaultPrompt": [
+      "Help me create an OpenSCAD model."
+    ]
   }
 }

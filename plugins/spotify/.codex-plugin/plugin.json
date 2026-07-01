@@ -1,18 +1,29 @@
 {
   "name": "spotify",
   "version": "0.1.0",
-  "description": "Control Spotify playback \u2014 play, pause, skip, search, queue, volume, and more",
+  "description": "Control Spotify playback - play, pause, skip, search, queue, volume, and more",
+  "author": {
+    "name": "Fingerskier",
+    "url": "https://github.com/fingerskier"
+  },
   "homepage": "https://github.com/fingerskier/spotify-claude-plugin",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/fingerskier/spotify-claude-plugin"
-  },
+  "repository": "https://github.com/fingerskier/spotify-claude-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "codex",
+    "plugin",
+    "spotify"
+  ],
   "interface": {
-    "displayName": "spotify",
-    "description": "Control Spotify playback \u2014 play, pause, skip, search, queue, volume, and more"
-  },
-  "codex": {
-    "upstream": "claude",
-    "notes": "Codex wrapper manifest generated from fingerskier/claude-plugins marketplace reference."
+    "displayName": "Spotify",
+    "shortDescription": "Control Spotify playback - play, pause, skip, search, queue, volume, and more",
+    "longDescription": "Control Spotify playback - play, pause, skip, search, queue, volume, and more. This Codex marketplace wrapper points at the upstream Fingerskier plugin repository.",
+    "developerName": "Fingerskier",
+    "category": "Productivity",
+    "capabilities": [],
+    "websiteURL": "https://github.com/fingerskier/spotify-claude-plugin",
+    "defaultPrompt": [
+      "Help me control Spotify playback."
+    ]
   }
 }

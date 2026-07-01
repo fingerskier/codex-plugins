@@ -2,17 +2,28 @@
   "name": "dex",
   "version": "0.1.0",
   "description": "Scheduler plugin for Codex",
+  "author": {
+    "name": "Fingerskier",
+    "url": "https://github.com/fingerskier"
+  },
   "homepage": "https://github.com/fingerskier/dex-claude-plugin",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/fingerskier/dex-claude-plugin"
-  },
+  "repository": "https://github.com/fingerskier/dex-claude-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "codex",
+    "plugin",
+    "dex"
+  ],
   "interface": {
-    "displayName": "dex",
-    "description": "Scheduler plugin for Codex"
-  },
-  "codex": {
-    "upstream": "claude",
-    "notes": "Codex wrapper manifest generated from fingerskier/claude-plugins marketplace reference."
+    "displayName": "Dex",
+    "shortDescription": "Scheduler plugin for Codex",
+    "longDescription": "Scheduler plugin for Codex. This Codex marketplace wrapper points at the upstream Fingerskier plugin repository.",
+    "developerName": "Fingerskier",
+    "category": "Productivity",
+    "capabilities": [],
+    "websiteURL": "https://github.com/fingerskier/dex-claude-plugin",
+    "defaultPrompt": [
+      "Help me schedule my Codex tasks."
+    ]
   }
 }

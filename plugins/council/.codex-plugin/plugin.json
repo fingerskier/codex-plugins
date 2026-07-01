@@ -1,0 +1,39 @@
+{
+  "name": "council",
+  "version": "2026.6.30",
+  "description": "Convene a council of personality seats for deliberation, review, and bounded autonomous work.",
+  "author": {
+    "name": "Fingerskier",
+    "url": "https://github.com/fingerskier"
+  },
+  "homepage": "https://github.com/fingerskier/council-claude-plugin",
+  "repository": "https://github.com/fingerskier/council-claude-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "codex",
+    "council",
+    "deliberation",
+    "multi-agent",
+    "orchestration"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Council",
+    "shortDescription": "Convene personality-seat councils in Codex.",
+    "longDescription": "Council convenes project-local .council rosters from bundled templates, runs multi-perspective meetings, and drives bounded work sessions while preserving dissents and durable records.",
+    "developerName": "Fingerskier",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write",
+      "Multi-agent"
+    ],
+    "websiteURL": "https://github.com/fingerskier/council-claude-plugin",
+    "defaultPrompt": [
+      "council convene software-team",
+      "council info",
+      "council meeting \"Should we ship this?\""
+    ],
+    "brandColor": "#4F7CAC"
+  }
+}

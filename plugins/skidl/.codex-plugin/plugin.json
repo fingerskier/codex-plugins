@@ -2,17 +2,28 @@
   "name": "skidl",
   "version": "0.1.0",
   "description": "Design electronic schematics and PCB layouts using SKiDL",
+  "author": {
+    "name": "Fingerskier",
+    "url": "https://github.com/fingerskier"
+  },
   "homepage": "https://github.com/fingerskier/skidl-claude-plugin",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/fingerskier/skidl-claude-plugin"
-  },
+  "repository": "https://github.com/fingerskier/skidl-claude-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "codex",
+    "plugin",
+    "skidl"
+  ],
   "interface": {
-    "displayName": "skidl",
-    "description": "Design electronic schematics and PCB layouts using SKiDL"
-  },
-  "codex": {
-    "upstream": "claude",
-    "notes": "Codex wrapper manifest generated from fingerskier/claude-plugins marketplace reference."
+    "displayName": "SKiDL",
+    "shortDescription": "Design electronic schematics and PCB layouts using SKiDL",
+    "longDescription": "Design electronic schematics and PCB layouts using SKiDL. This Codex marketplace wrapper points at the upstream Fingerskier plugin repository.",
+    "developerName": "Fingerskier",
+    "category": "Productivity",
+    "capabilities": [],
+    "websiteURL": "https://github.com/fingerskier/skidl-claude-plugin",
+    "defaultPrompt": [
+      "Help me design a circuit with SKiDL."
+    ]
   }
 }

@@ -1,18 +1,29 @@
 {
   "name": "terse",
   "version": "0.1.0",
-  "description": "Ultra-compressed communication \u2014 cuts 50-70% of output tokens",
+  "description": "Ultra-compressed communication - cuts 50-70% of output tokens",
+  "author": {
+    "name": "Fingerskier",
+    "url": "https://github.com/fingerskier"
+  },
   "homepage": "https://github.com/fingerskier/terse-claude-plugin",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/fingerskier/terse-claude-plugin"
-  },
+  "repository": "https://github.com/fingerskier/terse-claude-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "codex",
+    "plugin",
+    "terse"
+  ],
   "interface": {
-    "displayName": "terse",
-    "description": "Ultra-compressed communication \u2014 cuts 50-70% of output tokens"
-  },
-  "codex": {
-    "upstream": "claude",
-    "notes": "Codex wrapper manifest generated from fingerskier/claude-plugins marketplace reference."
+    "displayName": "Terse",
+    "shortDescription": "Ultra-compressed communication - cuts 50-70% of output tokens",
+    "longDescription": "Ultra-compressed communication - cuts 50-70% of output tokens. This Codex marketplace wrapper points at the upstream Fingerskier plugin repository.",
+    "developerName": "Fingerskier",
+    "category": "Productivity",
+    "capabilities": [],
+    "websiteURL": "https://github.com/fingerskier/terse-claude-plugin",
+    "defaultPrompt": [
+      "Help me make this response more concise."
+    ]
   }
 }

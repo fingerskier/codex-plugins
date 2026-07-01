@@ -2,17 +2,28 @@
   "name": "tail",
   "version": "0.1.0",
   "description": "Run background processes and stream logs back to Codex",
+  "author": {
+    "name": "Fingerskier",
+    "url": "https://github.com/fingerskier"
+  },
   "homepage": "https://github.com/fingerskier/tail-claude-plugin",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/fingerskier/tail-claude-plugin"
-  },
+  "repository": "https://github.com/fingerskier/tail-claude-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "codex",
+    "plugin",
+    "tail"
+  ],
   "interface": {
-    "displayName": "tail",
-    "description": "Run background processes and stream logs back to Codex"
-  },
-  "codex": {
-    "upstream": "claude",
-    "notes": "Codex wrapper manifest generated from fingerskier/claude-plugins marketplace reference."
+    "displayName": "Tail",
+    "shortDescription": "Run background processes and stream logs back to Codex",
+    "longDescription": "Run background processes and stream logs back to Codex. This Codex marketplace wrapper points at the upstream Fingerskier plugin repository.",
+    "developerName": "Fingerskier",
+    "category": "Productivity",
+    "capabilities": [],
+    "websiteURL": "https://github.com/fingerskier/tail-claude-plugin",
+    "defaultPrompt": [
+      "Help me run a command and watch its logs."
+    ]
   }
 }

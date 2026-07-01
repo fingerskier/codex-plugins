@@ -1,18 +1,29 @@
 {
   "name": "mozart",
   "version": "0.1.0",
-  "description": "MIDI plugin \u2014 load, analyze, edit, and compose MIDI files",
+  "description": "MIDI plugin for loading, analyzing, editing, and composing MIDI files",
+  "author": {
+    "name": "Fingerskier",
+    "url": "https://github.com/fingerskier"
+  },
   "homepage": "https://github.com/fingerskier/mozart-claude-plugin",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/fingerskier/mozart-claude-plugin"
-  },
+  "repository": "https://github.com/fingerskier/mozart-claude-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "codex",
+    "plugin",
+    "mozart"
+  ],
   "interface": {
-    "displayName": "mozart",
-    "description": "MIDI plugin \u2014 load, analyze, edit, and compose MIDI files"
-  },
-  "codex": {
-    "upstream": "claude",
-    "notes": "Codex wrapper manifest generated from fingerskier/claude-plugins marketplace reference."
+    "displayName": "Mozart",
+    "shortDescription": "MIDI plugin for loading, analyzing, editing, and composing MIDI files",
+    "longDescription": "MIDI plugin for loading, analyzing, editing, and composing MIDI files. This Codex marketplace wrapper points at the upstream Fingerskier plugin repository.",
+    "developerName": "Fingerskier",
+    "category": "Productivity",
+    "capabilities": [],
+    "websiteURL": "https://github.com/fingerskier/mozart-claude-plugin",
+    "defaultPrompt": [
+      "Help me analyze and edit a MIDI file."
+    ]
   }
 }

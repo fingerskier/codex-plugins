@@ -2,17 +2,28 @@
   "name": "micropython",
   "version": "0.1.0",
   "description": "Interact with MicroPython devices within Codex",
+  "author": {
+    "name": "Fingerskier",
+    "url": "https://github.com/fingerskier"
+  },
   "homepage": "https://github.com/fingerskier/micropython-claude-plugin",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/fingerskier/micropython-claude-plugin"
-  },
+  "repository": "https://github.com/fingerskier/micropython-claude-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "codex",
+    "plugin",
+    "micropython"
+  ],
   "interface": {
-    "displayName": "micropython",
-    "description": "Interact with MicroPython devices within Codex"
-  },
-  "codex": {
-    "upstream": "claude",
-    "notes": "Codex wrapper manifest generated from fingerskier/claude-plugins marketplace reference."
+    "displayName": "MicroPython",
+    "shortDescription": "Interact with MicroPython devices within Codex",
+    "longDescription": "Interact with MicroPython devices within Codex. This Codex marketplace wrapper points at the upstream Fingerskier plugin repository.",
+    "developerName": "Fingerskier",
+    "category": "Productivity",
+    "capabilities": [],
+    "websiteURL": "https://github.com/fingerskier/micropython-claude-plugin",
+    "defaultPrompt": [
+      "Help me work with a MicroPython device."
+    ]
   }
 }
